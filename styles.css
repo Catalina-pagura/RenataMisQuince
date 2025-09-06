@@ -1,0 +1,25 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+/* Contenedor de las imágenes */
+.stack {
+  display: block;
+  max-width: 100%;
+}
+
+/* Imágenes apiladas una debajo de otra */
+.stack img {
+  display: block;
+  width: 100%;    /* que se adapten al ancho del dispositivo */
+  height: auto;   /* mantienen su proporción */
+  margin: 0 auto;
+}
+
+/* Variante opcional: no agrandar por encima de su tamaño real */
+.stack.no-upscale img {
+  width: auto;
+  max-width: 100%;
+}
